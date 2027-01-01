@@ -1524,6 +1524,15 @@
             #title-main { font-size: clamp(1.3rem, 3.4vw, 2.2rem) !important; }
             #fighters { gap: 8px !important; }
         }
+
+        /* phones: keep the cards off the edges and the stat numbers whole */
+        @media (max-width: 700px) {
+            #fighters { padding: 0 8px !important; gap: 6px !important; }
+            .fighter-name { font-size: .66rem !important; letter-spacing: 0 !important; }
+            .class-badge { font-size: .48rem !important; letter-spacing: .04em !important; }
+            .special-name { font-size: .68rem !important; }
+            .stat-val { width: 16px !important; font-size: .5rem !important; }
+        }
 </style>
 </head>
 <body>
